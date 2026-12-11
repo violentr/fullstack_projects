@@ -148,3 +148,11 @@ a:hover{
         border-radius: 0;
     }
 }
+
+form div.incorrect label {
+    background-color: red;
+}
+
+form div.incorrect input {
+    border-color: red;
+}
