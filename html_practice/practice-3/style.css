@@ -30,3 +30,33 @@ nav a:hover{
 nav a.active{
     color: black;
 }
+
+header{
+    padding: calc(50px + 1rem + 2px);
+}
+h1 {
+    margin-top:100px;
+    font-size: 3.75rem;
+    font-weight: bold;
+    line-height: 1.2em;
+}
+
+h1 + p {
+    width: 800px;
+    margin: 35px auto;
+}
+
+#cta-btn{
+    text-decoration: none;
+    text-transform: uppercase;
+    background: linear-gradient(to right, #d786ff, #722cff);
+    display: inline-block;
+    padding: 1em 3em;
+    font-weight: 600;
+    border-radius: 1000px;
+    transition: 150ms ease;
+}
+
+#cta-btn:hover{
+    scale: 1.1;
+}
